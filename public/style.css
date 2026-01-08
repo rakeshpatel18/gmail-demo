@@ -1,0 +1,10 @@
+/* Custom.css */
+.email-unread {
+  background-color: #e9ecef; /* A light gray background */
+  font-weight: bold;
+}
+
+.email-read {
+  background-color: #fff; /* White background */
+  color: #6c757d; /* Muted text color */
+}
